@@ -9,7 +9,7 @@
 | 구분 | 내용 |
 |------|------|
 | 행사명 | Korea MCT 온라인벙개 202509 |
-| 일시 | 2025년 9월 24일(수) 오후 7시 ~ 9시 (약 2시간) |
+| 일시 | 2025년 9월 23일(화) 오후 9시 ~ 10시30분 (약 1시간반) |
 | 장소 | 온라인 (Microsoft Teams) |
 | 참가비 | 무료 |
 | 대상 | 전·현직 MCT, MCT Facebook 공식 페이지 멤버, 예비 MCT, 관심 있는 누구나 |
@@ -33,10 +33,10 @@
 
 ## 소통 채널
 
-• Korea MCT 페이스북 그룹: [바로가기](https://www.facebook.com/groups/koreamct)
-• 페이스북 메신저: [바로가기](https://m.me/ch/AbbKFbmrNr4VWg95/)
-• 카카오톡 오픈채팅방: [바로가기](https://open.kakao.com/o/gkXDlLqh)
-• MCT 연락처 수집: [설문지 바로가기](https://forms.office.com/r/TMb82tTDCN)
+- Korea MCT 페이스북 그룹: [바로가기](https://www.facebook.com/groups/koreamct)
+- 페이스북 메신저: [바로가기](https://m.me/ch/AbbKFbmrNr4VWg95/)
+- 카카오톡 오픈채팅방: [바로가기](https://open.kakao.com/o/gkXDlLqh)
+- MCT 연락처 수집: [설문지 바로가기](https://forms.office.com/r/TMb82tTDCN)
 
 ### 문의사항
 
