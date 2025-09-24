@@ -30,6 +30,9 @@
 
 [피드백 예에~](https://forms.office.com/r/w3p5Mt9hcw)
 
+<img width="1729" height="1043" alt="image" src="https://github.com/user-attachments/assets/7b7bd722-de80-4779-be2e-41e7dcd3f354" />
+<img width="800" height="515" alt="image" src="https://github.com/user-attachments/assets/4d181368-7f78-471a-91bd-da37c36abb05" />
+
 
 ## 소통 채널
 
